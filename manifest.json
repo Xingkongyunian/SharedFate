@@ -1,9 +1,9 @@
-﻿{
-  "name": "DefibCharge",
-  "version_number": "2.3.0",
+{
+  "name": "同命共享",
+  "version_number": "0.1.0",
   "website_url": "",
-  "description": "充电除颤仪：满电可配次数、复活保留、卡车充电、手持能量条，并支持联机同步电量。",
+  "description": "同命共享：有人掉血，全队一起掉；有人阵亡，全队再扣 5% 最大生命。比例、是否可致死、换算方式全部可配，防一次团灭。",
   "dependencies": [
-    "BepInEx-BepInExPack-5.4.2100"
+    "BepInEx-BepInExPack-5.4.2305"
   ]
 }
