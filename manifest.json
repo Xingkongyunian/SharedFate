@@ -1,9 +1,9 @@
 {
-  "name": "PlanetMusicPlayer",
-  "version_number": "0.0.5",
-  "website_url": "https://github.com/Xingkongyunian/REPO",
-  "description": "星球音乐播放器：游戏内搜歌、每日推荐、播放与 3D 歌词。",
+  "name": "StarCurtain",
+  "version_number": "2.1.1",
+  "website_url": "",
+  "description": "在自己的屏幕上实时投影本地玩家的机器人模型与装扮，动作、表情、换装全部跟随，纯客户端表现，不影响联机。",
   "dependencies": [
-    "BepInEx-BepInExPack-5.4.2305"
+    "BepInEx-BepInExPack-5.4.2100"
   ]
 }
