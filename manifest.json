@@ -1,9 +1,9 @@
 {
-  "name": "RepoChineseInputPlus",
-  "version_number": "2.0.0",
-  "website_url": "https://github.com/liuxuefeng1997/R.E.P.O.Mods.Feedback.Only",
-  "description": "0.5.1 版中文输入：菜单输入框支持输入法组合、Ctrl+V 粘贴、去除强制大写；聊天框使用游戏原生 IME。",
+  "name": "PlanetMusicPlayer",
+  "version_number": "0.0.5",
+  "website_url": "https://github.com/Xingkongyunian/REPO",
+  "description": "星球音乐播放器：游戏内搜歌、每日推荐、播放与 3D 歌词。",
   "dependencies": [
-    "BepInEx-BepInExPack-5.4.2100"
+    "BepInEx-BepInExPack-5.4.2305"
   ]
 }
