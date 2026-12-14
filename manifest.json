@@ -1,8 +1,8 @@
-{
-  "name": "StarCurtain",
-  "version_number": "2.1.1",
+﻿{
+  "name": "DefibCharge",
+  "version_number": "2.3.0",
   "website_url": "",
-  "description": "在自己的屏幕上实时投影本地玩家的机器人模型与装扮，动作、表情、换装全部跟随，纯客户端表现，不影响联机。",
+  "description": "充电除颤仪：满电可配次数、复活保留、卡车充电、手持能量条，并支持联机同步电量。",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100"
   ]
